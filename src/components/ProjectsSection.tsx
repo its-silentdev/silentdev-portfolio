@@ -144,7 +144,7 @@ export function ProjectsSection({ onSelectProject }: ProjectsSectionProps) {
             className="hero-heading font-black uppercase text-center leading-none tracking-tight mb-12 sm:mb-16 md:mb-20"
             style={{ fontSize: 'clamp(3rem, 12vw, 160px)' }}
           >
-            Project
+            Projects
           </h2>
         </FadeIn>
 

@@ -9,7 +9,7 @@ interface CharProps {
 }
 
 function AnimatedChar({ char, range, progress }: CharProps) {
-  const opacity = useTransform(progress, range, [0.2, 1]);
+  const opacity = useTransform(progress, range, [0.55, 1]);
 
   return (
     <span className="relative inline-block">

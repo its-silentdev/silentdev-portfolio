@@ -144,11 +144,11 @@ export const PROJECTS: ProjectItem[] = [
     deliverables: ['AI Web App', 'Exam Papers', 'Schools & Colleges'],
     liveUrl: 'https://papergenerator007.lovable.app/',
     col1Images: [
-      '/assets/asset-01.webp',
-      '/assets/asset-02.webp',
+      '/assets/project-paperly.svg',
+      '/assets/project-paperly.svg',
     ],
     col2Image:
-      '/assets/asset-03.webp',
+      '/assets/project-paperly.svg',
   },
   {
     number: '02',
@@ -160,11 +160,11 @@ export const PROJECTS: ProjectItem[] = [
     deliverables: ['AI Web App', 'CV Templates', 'PDF/Word Export'],
     liveUrl: 'https://craftcv-studio-342356550933.asia-east1.run.app/',
     col1Images: [
-      '/assets/asset-04.webp',
-      '/assets/asset-05.webp',
+      '/assets/project-craftcv.svg',
+      '/assets/project-craftcv.svg',
     ],
     col2Image:
-      '/assets/asset-06.webp',
+      '/assets/project-craftcv.svg',
   },
   {
     number: '03',
@@ -176,11 +176,11 @@ export const PROJECTS: ProjectItem[] = [
     deliverables: ['Website', 'Modern Computer Academy'],
     liveUrl: 'https://moderncomputeracademy.vercel.app/',
     col1Images: [
-      '/assets/asset-07.webp',
-      '/assets/asset-09.webp',
+      '/assets/project-academy.svg',
+      '/assets/project-academy.svg',
     ],
     col2Image:
-      '/assets/asset-08.webp',
+      '/assets/project-academy.svg',
   },
   {
     number: '04',
@@ -190,14 +190,14 @@ export const PROJECTS: ProjectItem[] = [
     summary:
       'QR-based augmented reality platform to view products in 3D in your own room — no app needed.',
     deliverables: ['AR', '3D', 'In Development'],
-    liveUrl: 'https://www.tiktok.com/@its_silentdev',
+    liveUrl: 'https://its-silentdev.vercel.app/#projects',
     buttonLabel: 'In Development',
     col1Images: [
-      '/assets/asset-01.webp',
-      '/assets/asset-02.webp',
+      '/assets/project-arscan.svg',
+      '/assets/project-arscan.svg',
     ],
     col2Image:
-      '/assets/asset-03.webp',
+      '/assets/project-arscan.svg',
   },
   {
     number: '05',
@@ -210,11 +210,11 @@ export const PROJECTS: ProjectItem[] = [
     liveUrl: 'https://www.tiktok.com/@its_silentdev',
     buttonLabel: 'Follow Updates',
     col1Images: [
-      '/assets/asset-04.webp',
-      '/assets/asset-05.webp',
+      '/assets/project-coming.svg',
+      '/assets/project-coming.svg',
     ],
     col2Image:
-      '/assets/asset-06.webp',
+      '/assets/project-coming.svg',
   },
 ];
 
@@ -268,14 +268,14 @@ export const CERTIFICATES = [
     issuer: 'HP LIFE',
     date: '7 Oct 2026',
     detail: 'Key AI concepts, business applications, data and ethics.',
-    url: 'https://portfolio-adil-007.vercel.app/assets/certificates/ai-for-beginners.pdf',
+    url: '/certificates/ai-for-beginners.pdf',
   },
   {
     title: 'Critical Thinking in the AI Era',
     issuer: 'HP LIFE',
     date: '7 Oct 2026',
     detail: 'Spotting distorted AI content, countering bias and practical fact-checking.',
-    url: 'https://portfolio-adil-007.vercel.app/assets/certificates/critical-thinking-ai.pdf',
+    url: '/certificates/critical-thinking-ai.pdf',
   },
 ];
 
