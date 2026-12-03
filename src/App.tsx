@@ -39,6 +39,7 @@ export default function App() {
       className="min-h-screen bg-[#0C0C0C] text-[#D7E2EA]"
       style={{ overflowX: 'clip' }}
     >
+      <Analytics />
       <main>
         <HeroSection onOpenContact={() => openContact('AI Web Apps')} />
         <MarqueeSection />
