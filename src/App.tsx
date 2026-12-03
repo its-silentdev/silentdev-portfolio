@@ -4,6 +4,7 @@
  */
 
 import React, { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { AboutSection } from './components/AboutSection';
 import { ContactModal } from './components/ContactModal';
 import { HeroSection } from './components/HeroSection';
@@ -59,6 +60,8 @@ export default function App() {
         initialService={selectedService}
         onClose={() => setContactOpen(false)}
       />
+      
+      <Analytics />
     </div>
   );
 }
