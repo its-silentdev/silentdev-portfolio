@@ -4,6 +4,7 @@
  */
 
 import React, { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { AboutSection } from './components/AboutSection';
 import { ContactModal } from './components/ContactModal';
 import { HeroSection } from './components/HeroSection';
@@ -38,6 +39,7 @@ export default function App() {
       className="min-h-screen bg-[#0C0C0C] text-[#D7E2EA]"
       style={{ overflowX: 'clip' }}
     >
+      <Analytics />
       <main>
         <HeroSection onOpenContact={() => openContact('AI Web Apps')} />
         <MarqueeSection />
